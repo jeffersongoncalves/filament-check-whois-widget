@@ -18,7 +18,7 @@ use JeffersonGoncalves\FilamentCheckWhoisWidget\FilamentCheckWhoisWidgetPlugin;
 #[AllowDynamicProperties]
 class CheckWhoisWidget extends Widget
 {
-    protected static bool $isLazy = false;
+    protected static ?bool $isLazyLoaded = false;
 
     protected string $view = 'filament-check-whois-widget::filament.widgets.check-whois-widget';
 
